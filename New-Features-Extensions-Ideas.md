@@ -1,0 +1,1 @@
+Thie page is to provide a list of extensions ideas and new features.
