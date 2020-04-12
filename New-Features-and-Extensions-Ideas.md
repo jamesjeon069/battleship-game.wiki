@@ -35,18 +35,18 @@ This page provides a list of extensions ideas and new features that could potent
 
 ## Difficulty (James, Glaiza)
 * Player can change the AI difficulty - James
-* * Easy - Glaiza
-* * Intermediate - Glaiza
-* * Hard - Glaiza
+  * Easy - Glaiza
+  * Intermediate - Glaiza
+  * Hard - Glaiza
 * Player can select different size of grids - James
-* * Miniature: 5x5 - Glaiza
-* * Normal: 10x10 - Glaiza
-* * Pro: 20x20 - Glaiza
+  * Miniature: 5x5 - Glaiza
+  * Normal: 10x10 - Glaiza
+  * Pro: 20x20 - Glaiza
 * Player can modify the grid setting (adding mines/obstacles) - James
 * Player can select varying number and sizes of ships - Glaiza
-* * Easy: 7 ships
-* * Normal: 5 ships
-* * Hard: 3 ships
+  * Easy: 7 ships
+  * Normal: 5 ships
+  * Hard: 3 ships
 
 ## Multiple Maps (Chris, James)
 * Introduce multiple in-game maps (e.g. Pacific ocean, Antarctica, Black Sea, etc.)
