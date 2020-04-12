@@ -1,11 +1,11 @@
-Thie page is to provide a list of extensions ideas and new features.
+This page provides a list of extensions ideas and new features that could potentially be added to make the game more challenging and intuitive.
 
-# New Features
-
-## Add sound effects (Chris)
-* Main Menu
-* When a ship is shot/hit
-* Game Over (when the player wins/loses)
+## Add sound effects (Chris, Glaiza)
+* Main Menu - Chris
+* When a ship is shot/hit - Chris
+* When a shot is missed - Glaiza
+* When a ship is sunk - Glaiza
+* Game Over (when the player wins/loses)- Chris
 
 ## Rematch option (Chris)
 * Once the game is finished a rematch button is available
@@ -17,9 +17,11 @@ Thie page is to provide a list of extensions ideas and new features.
 * Adding timer for limiting each turn in higher difficulty mode
 * Adding timer for the entire game for the faster pace
 
-## Various game modes (James, Glaiza)
+## Multiple Rounds (James, Glaiza)
 * 'Best out of 3 multiple rounds' in a single game - James
 * Allows the player to choose between 3, 5 and 7 rounds of the game. - Glaiza
+
+## Game Mode Variants (Glaiza)
 * **Sunk In Silence**: Enables a player to decline to announce that a ship has been sunk requiring the opponent to take further shots in order to confirm that an area is clear. - Glaiza
 * **Moveable Ships**: Allows a player to move one of their ships to a new, uncalled location every 4th or 5th move. - Glaiza
 * **Salvo Shooting**: Players fire 3 shots at once instead of a single shot on each turn. - Glaiza
@@ -31,10 +33,20 @@ Thie page is to provide a list of extensions ideas and new features.
 * **Big Ocean**: Players will battle on a 20x20 grid containing the following vessels: one 8-square Battleship, one 7-square Battlecruiser, two 6-square Cruisers, two 5-square Light Cruisers, three 4-square Destroyers and four 3-square Submarines. A player can shoot 5 times in each turn. - Glaiza
 
 
-## Difficulty (James)
-* Player can change the AI difficulty
-* Player can select different size of grids
-* Player can modify the grid setting (adding mines/obstacles)
+## Difficulty (James, Glaiza)
+* Player can change the AI difficulty - James
+* * Easy - Glaiza
+* * Intermediate - Glaiza
+* * Hard - Glaiza
+* Player can select different size of grids - James
+* * Miniature: 5x5 - Glaiza
+* * Normal: 10x10 - Glaiza
+* * Pro: 20x20 - Glaiza
+* Player can modify the grid setting (adding mines/obstacles) - James
+* Player can select varying number and sizes of ships - Glaiza
+* * Easy: 7 ships
+* * Normal: 5 ships
+* * Hard: 3 ships
 
 ## Multiple Maps (Chris, James)
 * Introduce multiple in-game maps (e.g. Pacific ocean, Antarctica, Black Sea, etc.)
