@@ -1,11 +1,5 @@
 This page provides a list of extensions ideas and new features that could potentially be added to make the game more challenging and intuitive.
 
-## Add sound effects (Chris, Glaiza)
-* Main Menu - Chris
-* When a ship is shot/hit - Chris
-* When a shot is missed - Glaiza
-* When a ship is sunk - Glaiza
-* Game Over (when the player wins/loses)- Chris
 
 ## Rematch option (Chris)
 * Once the game is finished a rematch button is available
@@ -34,10 +28,6 @@ This page provides a list of extensions ideas and new features that could potent
 
 
 ## Difficulty (James, Glaiza)
-* Player can change the AI difficulty - James
-  * Easy - Glaiza
-  * Intermediate - Glaiza
-  * Hard - Glaiza
 * Player can select different size of grids - James
   * Miniature: 5x5 - Glaiza
   * Normal: 10x10 - Glaiza
