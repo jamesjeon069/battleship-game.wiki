@@ -51,3 +51,6 @@ This page provides a list of extensions ideas and new features that could potent
 ## Multiple Maps (Chris, James)
 * Introduce multiple in-game maps (e.g. Pacific ocean, Antarctica, Black Sea, etc.)
 
+## Tutorial, tips, and controller guide (James)
+* Tutorial of how the game will be run, tips of winning with respect to different difficulty levels, and controller guide for newbie players 
+
