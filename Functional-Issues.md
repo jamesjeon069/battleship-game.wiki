@@ -1,16 +1,16 @@
 This page is to provide the list of functional issues
 
-# Visual issues
+## Visual issues
 * No splash/explosion animations and images, only sounds exist
 
-# In-game issues
+## In-game issues
 * Missing in-game menu button
 * No message of winner/loser is shown at the end of the game, only sounds exist
 
-# Deployment issues
+## Deployment issues
 * Ship's name is not showing when clicked
 
-# General issues
+## General issues
 * 2Player mode is unavailable
 
  
