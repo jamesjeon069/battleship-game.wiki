@@ -29,9 +29,9 @@ This page provides a list of extensions ideas and new features that could potent
 
 ## Difficulty (James, Glaiza)
 * Player can select different size of grids - James
-  * Miniature: 5x5 - Glaiza
+  * Easy: 5x5 - Glaiza
   * Normal: 10x10 - Glaiza
-  * Pro: 20x20 - Glaiza
+  * Hard: 20x20 - Glaiza
 * Player can modify the grid setting (adding mines/obstacles) - James
 * Player can select varying number and sizes of ships - Glaiza
   * Easy: 7 ships
