@@ -1,5 +1,10 @@
 This page provides a list of extensions ideas and new features that could potentially be added to make the game more challenging and intuitive.
 
+## Save option
+* User should be able to save the ongoing game
+
+## Load option
+* User should be able to load the saved game
 
 ## Rematch option 
 * Once the game is finished a rematch button is available
