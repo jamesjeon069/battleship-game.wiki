@@ -49,3 +49,11 @@ This page provides a list of extensions ideas and new features that could potent
 ## Tutorial, tips, and controller guide 
 * Tutorial of how the game will be run, tips of winning with respect to different difficulty levels, and controller guide for newbie players 
 
+## Rank
+* The player gains experience based on the difficulty of match completed. Once the current experience bar is full, the player gets a higher rank. The player starts at Rookie and can achieve up to Commander.
+
+## Shop
+* After each match, a player earns gold and experience. The player can use gold to upgrade ships, unlock new weapons and purchase powerups.
+
+## Bonus & Powerups
+* Depending on the rank of the player, the player gets different amount of bonus for gold & experience. The player can purchase powerups and use it in game.
