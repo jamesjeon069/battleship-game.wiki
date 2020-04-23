@@ -9,6 +9,7 @@ This page is to provide the list of functional issues
 
 ## Deployment issues
 * Ship's name is not showing when clicked
+* Ship's position does not synchronize with the mouse position 
 
 ## General issues
 * 2Player mode is unavailable
