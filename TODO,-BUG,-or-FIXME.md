@@ -1,8 +1,17 @@
-## List of all TODO, BUG, or FIXME codes in the codebase:
-
+# List of all TODO, BUG, or FIXME codes in the codebase:
+## C# Version (Patrick)
 ### Player.cs
+-----Line 126: TODO: Change to default(_) if this is not a reference type
 -----Line 133: TODO: Change to default(_) if this is not a reference type
+-----Line 213: TODO: Change to default(_) if this is not a reference type
 
+### AIHardPlayer.cs
+-----Line 186: TODO: Change to default(_) if this is not a reference type
+
+### Tile.cs
+-----Line 22: TODO: Change to default(_) if this is not a reference type
+
+## VB version
 ### DeploymentController.vb
 -----Line 118: FIXME
 
